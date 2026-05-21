@@ -1,0 +1,202 @@
+{
+  "season": "IPL 2026",
+  "status": "In Progress — Match Day 40",
+  "standings": [
+    {"pos":1,"team":"Gujarat Titans","short":"GT","played":12,"won":9,"lost":3,"nrr":"+0.872","points":18},
+    {"pos":2,"team":"Kolkata Knight Riders","short":"KKR","played":13,"won":9,"lost":4,"nrr":"+0.645","points":18},
+    {"pos":3,"team":"Rajasthan Royals","short":"RR","played":12,"won":8,"lost":4,"nrr":"+0.523","points":16},
+    {"pos":4,"team":"Chennai Super Kings","short":"CSK","played":13,"won":7,"lost":5,"nrr":"+0.312","points":15},
+    {"pos":5,"team":"Sunrisers Hyderabad","short":"SRH","played":12,"won":7,"lost":5,"nrr":"+0.198","points":14},
+    {"pos":6,"team":"Mumbai Indians","short":"MI","played":13,"won":6,"lost":7,"nrr":"-0.120","points":12},
+    {"pos":7,"team":"Royal Challengers Bengaluru","short":"RCB","played":12,"won":6,"lost":6,"nrr":"-0.045","points":12},
+    {"pos":8,"team":"Delhi Capitals","short":"DC","played":13,"won":5,"lost":8,"nrr":"-0.356","points":10},
+    {"pos":9,"team":"Lucknow Super Giants","short":"LSG","played":12,"won":4,"lost":8,"nrr":"-0.678","points":8},
+    {"pos":10,"team":"Punjab Kings","short":"PBKS","played":13,"won":3,"lost":10,"nrr":"-1.102","points":6}
+  ],
+  "players": [
+    {
+      "name":"Shubman Gill","team":"GT","role":"Batter","nationality":"Indian",
+      "batting":{"matches":12,"innings":12,"runs":623,"average":56.63,"strike_rate":152.3,"fifties":4,"hundreds":2,"fours":58,"sixes":31,"highest":112,"not_outs":1},
+      "bowling":{"matches":12,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Virat Kohli","team":"RCB","role":"Batter","nationality":"Indian",
+      "batting":{"matches":12,"innings":12,"runs":589,"average":53.54,"strike_rate":141.8,"fifties":5,"hundreds":1,"fours":62,"sixes":22,"highest":104,"not_outs":1},
+      "bowling":{"matches":12,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Travis Head","team":"SRH","role":"Batter","nationality":"Australian",
+      "batting":{"matches":12,"innings":12,"runs":542,"average":49.27,"strike_rate":178.9,"fifties":3,"hundreds":2,"fours":45,"sixes":38,"highest":118,"not_outs":1},
+      "bowling":{"matches":12,"innings":2,"wickets":1,"economy":8.5,"average":34.0,"best":"1/17"}
+    },
+    {
+      "name":"Suryakumar Yadav","team":"MI","role":"Batter","nationality":"Indian",
+      "batting":{"matches":13,"innings":13,"runs":510,"average":42.50,"strike_rate":168.3,"fifties":4,"hundreds":1,"fours":38,"sixes":35,"highest":108,"not_outs":1},
+      "bowling":{"matches":13,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Sanju Samson","team":"RR","role":"WK-Batter","nationality":"Indian",
+      "batting":{"matches":12,"innings":12,"runs":487,"average":44.27,"strike_rate":156.4,"fifties":3,"hundreds":1,"fours":41,"sixes":28,"highest":109,"not_outs":1},
+      "bowling":{"matches":12,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Ruturaj Gaikwad","team":"CSK","role":"Batter","nationality":"Indian",
+      "batting":{"matches":13,"innings":13,"runs":478,"average":39.83,"strike_rate":138.7,"fifties":4,"hundreds":0,"fours":52,"sixes":16,"highest":92,"not_outs":1},
+      "bowling":{"matches":13,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Jos Buttler","team":"RR","role":"WK-Batter","nationality":"English",
+      "batting":{"matches":12,"innings":12,"runs":456,"average":41.45,"strike_rate":162.8,"fifties":2,"hundreds":1,"fours":35,"sixes":30,"highest":107,"not_outs":1},
+      "bowling":{"matches":12,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Rishabh Pant","team":"DC","role":"WK-Batter","nationality":"Indian",
+      "batting":{"matches":13,"innings":13,"runs":445,"average":37.08,"strike_rate":159.5,"fifties":3,"hundreds":0,"fours":34,"sixes":28,"highest":97,"not_outs":1},
+      "bowling":{"matches":13,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Heinrich Klaasen","team":"SRH","role":"WK-Batter","nationality":"South African",
+      "batting":{"matches":12,"innings":12,"runs":432,"average":43.20,"strike_rate":185.4,"fifties":3,"hundreds":1,"fours":28,"sixes":34,"highest":104,"not_outs":2},
+      "bowling":{"matches":12,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Rohit Sharma","team":"MI","role":"Batter","nationality":"Indian",
+      "batting":{"matches":13,"innings":13,"runs":398,"average":33.16,"strike_rate":145.2,"fifties":3,"hundreds":0,"fours":42,"sixes":18,"highest":89,"not_outs":1},
+      "bowling":{"matches":13,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"KL Rahul","team":"LSG","role":"WK-Batter","nationality":"Indian",
+      "batting":{"matches":12,"innings":12,"runs":375,"average":34.09,"strike_rate":132.7,"fifties":3,"hundreds":0,"fours":38,"sixes":12,"highest":86,"not_outs":1},
+      "bowling":{"matches":12,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Shreyas Iyer","team":"KKR","role":"Batter","nationality":"Indian",
+      "batting":{"matches":13,"innings":13,"runs":412,"average":34.33,"strike_rate":136.4,"fifties":3,"hundreds":0,"fours":40,"sixes":15,"highest":94,"not_outs":1},
+      "bowling":{"matches":13,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Jasprit Bumrah","team":"MI","role":"Bowler","nationality":"Indian",
+      "batting":{"matches":13,"innings":3,"runs":12,"average":6.0,"strike_rate":80.0,"fifties":0,"hundreds":0,"fours":1,"sixes":0,"highest":8,"not_outs":1},
+      "bowling":{"matches":13,"innings":13,"wickets":24,"economy":6.45,"average":16.8,"best":"4/18","dot_ball_pct":48.2,"powerplay_wickets":8,"death_wickets":10}
+    },
+    {
+      "name":"Rashid Khan","team":"GT","role":"Bowler","nationality":"Afghan",
+      "batting":{"matches":12,"innings":5,"runs":78,"average":26.0,"strike_rate":195.0,"fifties":0,"hundreds":0,"fours":4,"sixes":8,"highest":42,"not_outs":2},
+      "bowling":{"matches":12,"innings":12,"wickets":21,"economy":6.72,"average":17.9,"best":"4/22","dot_ball_pct":45.6,"powerplay_wickets":2,"death_wickets":5}
+    },
+    {
+      "name":"Yuzvendra Chahal","team":"RR","role":"Bowler","nationality":"Indian",
+      "batting":{"matches":12,"innings":2,"runs":5,"average":5.0,"strike_rate":55.5,"fifties":0,"hundreds":0,"fours":0,"sixes":0,"highest":4,"not_outs":1},
+      "bowling":{"matches":12,"innings":12,"wickets":20,"economy":7.35,"average":19.2,"best":"3/15","dot_ball_pct":42.1,"powerplay_wickets":3,"death_wickets":4}
+    },
+    {
+      "name":"Mohammed Shami","team":"GT","role":"Bowler","nationality":"Indian",
+      "batting":{"matches":12,"innings":3,"runs":15,"average":7.5,"strike_rate":93.7,"fifties":0,"hundreds":0,"fours":2,"sixes":0,"highest":9,"not_outs":1},
+      "bowling":{"matches":12,"innings":12,"wickets":19,"economy":7.89,"average":21.4,"best":"3/28","dot_ball_pct":40.5,"powerplay_wickets":9,"death_wickets":6}
+    },
+    {
+      "name":"Pat Cummins","team":"SRH","role":"Bowler","nationality":"Australian",
+      "batting":{"matches":12,"innings":6,"runs":95,"average":19.0,"strike_rate":148.4,"fifties":0,"hundreds":0,"fours":8,"sixes":5,"highest":35,"not_outs":1},
+      "bowling":{"matches":12,"innings":12,"wickets":18,"economy":8.12,"average":22.8,"best":"3/21","dot_ball_pct":38.9,"powerplay_wickets":5,"death_wickets":8}
+    },
+    {
+      "name":"Ravindra Jadeja","team":"CSK","role":"All-rounder","nationality":"Indian",
+      "batting":{"matches":13,"innings":11,"runs":312,"average":34.66,"strike_rate":145.7,"fifties":2,"hundreds":0,"fours":28,"sixes":15,"highest":72,"not_outs":2},
+      "bowling":{"matches":13,"innings":13,"wickets":15,"economy":7.12,"average":23.5,"best":"3/19","dot_ball_pct":39.8,"powerplay_wickets":1,"death_wickets":3}
+    },
+    {
+      "name":"Andre Russell","team":"KKR","role":"All-rounder","nationality":"West Indian",
+      "batting":{"matches":13,"innings":13,"runs":345,"average":31.36,"strike_rate":192.7,"fifties":2,"hundreds":0,"fours":22,"sixes":32,"highest":78,"not_outs":2},
+      "bowling":{"matches":13,"innings":10,"wickets":12,"economy":9.45,"average":28.3,"best":"2/25","dot_ball_pct":32.1,"powerplay_wickets":1,"death_wickets":6}
+    },
+    {
+      "name":"Sunil Narine","team":"KKR","role":"All-rounder","nationality":"West Indian",
+      "batting":{"matches":13,"innings":13,"runs":389,"average":32.41,"strike_rate":174.8,"fifties":2,"hundreds":1,"fours":30,"sixes":28,"highest":102,"not_outs":1},
+      "bowling":{"matches":13,"innings":13,"wickets":14,"economy":6.58,"average":24.1,"best":"3/18","dot_ball_pct":44.2,"powerplay_wickets":6,"death_wickets":2}
+    },
+    {
+      "name":"Hardik Pandya","team":"MI","role":"All-rounder","nationality":"Indian",
+      "batting":{"matches":13,"innings":12,"runs":298,"average":27.09,"strike_rate":155.2,"fifties":1,"hundreds":0,"fours":22,"sixes":20,"highest":67,"not_outs":1},
+      "bowling":{"matches":13,"innings":11,"wickets":11,"economy":8.78,"average":26.7,"best":"2/22","dot_ball_pct":35.4,"powerplay_wickets":2,"death_wickets":5}
+    },
+    {
+      "name":"Axar Patel","team":"DC","role":"All-rounder","nationality":"Indian",
+      "batting":{"matches":13,"innings":10,"runs":215,"average":26.87,"strike_rate":142.3,"fifties":1,"hundreds":0,"fours":18,"sixes":10,"highest":58,"not_outs":2},
+      "bowling":{"matches":13,"innings":13,"wickets":16,"economy":7.02,"average":21.8,"best":"4/26","dot_ball_pct":41.5,"powerplay_wickets":4,"death_wickets":3}
+    },
+    {
+      "name":"Marcus Stoinis","team":"LSG","role":"All-rounder","nationality":"Australian",
+      "batting":{"matches":12,"innings":12,"runs":335,"average":30.45,"strike_rate":158.7,"fifties":2,"hundreds":0,"fours":25,"sixes":22,"highest":74,"not_outs":1},
+      "bowling":{"matches":12,"innings":8,"wickets":8,"economy":8.95,"average":30.1,"best":"2/28","dot_ball_pct":33.2,"powerplay_wickets":3,"death_wickets":3}
+    },
+    {
+      "name":"Glenn Maxwell","team":"RCB","role":"All-rounder","nationality":"Australian",
+      "batting":{"matches":12,"innings":12,"runs":356,"average":32.36,"strike_rate":172.8,"fifties":2,"hundreds":1,"fours":24,"sixes":28,"highest":105,"not_outs":1},
+      "bowling":{"matches":12,"innings":8,"wickets":7,"economy":8.15,"average":29.4,"best":"2/20","dot_ball_pct":35.8,"powerplay_wickets":1,"death_wickets":1}
+    },
+    {
+      "name":"Kagiso Rabada","team":"PBKS","role":"Bowler","nationality":"South African",
+      "batting":{"matches":13,"innings":4,"runs":22,"average":7.33,"strike_rate":110.0,"fifties":0,"hundreds":0,"fours":2,"sixes":1,"highest":12,"not_outs":1},
+      "bowling":{"matches":13,"innings":13,"wickets":17,"economy":8.23,"average":24.1,"best":"3/32","dot_ball_pct":39.1,"powerplay_wickets":7,"death_wickets":6}
+    },
+    {
+      "name":"Faf du Plessis","team":"RCB","role":"Batter","nationality":"South African",
+      "batting":{"matches":12,"innings":12,"runs":368,"average":33.45,"strike_rate":139.3,"fifties":3,"hundreds":0,"fours":40,"sixes":14,"highest":88,"not_outs":1},
+      "bowling":{"matches":12,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"David Warner","team":"DC","role":"Batter","nationality":"Australian",
+      "batting":{"matches":13,"innings":13,"runs":401,"average":33.41,"strike_rate":148.5,"fifties":3,"hundreds":0,"fours":45,"sixes":18,"highest":92,"not_outs":1},
+      "bowling":{"matches":13,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Quinton de Kock","team":"LSG","role":"WK-Batter","nationality":"South African",
+      "batting":{"matches":12,"innings":12,"runs":352,"average":29.33,"strike_rate":143.9,"fifties":2,"hundreds":1,"fours":38,"sixes":16,"highest":103,"not_outs":0},
+      "bowling":{"matches":12,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    },
+    {
+      "name":"Liam Livingstone","team":"PBKS","role":"All-rounder","nationality":"English",
+      "batting":{"matches":13,"innings":13,"runs":312,"average":26.0,"strike_rate":165.0,"fifties":2,"hundreds":0,"fours":20,"sixes":24,"highest":78,"not_outs":1},
+      "bowling":{"matches":13,"innings":6,"wickets":5,"economy":8.65,"average":32.4,"best":"2/30","dot_ball_pct":30.5,"powerplay_wickets":0,"death_wickets":1}
+    },
+    {
+      "name":"MS Dhoni","team":"CSK","role":"WK-Batter","nationality":"Indian",
+      "batting":{"matches":13,"innings":10,"runs":198,"average":33.0,"strike_rate":178.3,"fifties":1,"hundreds":0,"fours":12,"sixes":16,"highest":56,"not_outs":4},
+      "bowling":{"matches":13,"innings":0,"wickets":0,"economy":0,"average":0,"best":"—"}
+    }
+  ],
+  "matches": [
+    {"match_id":"M01","date":"2026-03-22","team1":"KKR","team2":"MI","venue":"Eden Gardens, Kolkata","winner":"KKR","margin":"8 wickets","motm":"Sunil Narine","team1_score":"168/7","team2_score":"171/2","summary":"Narine's explosive 78*(38) powered KKR to a dominant win."},
+    {"match_id":"M02","date":"2026-03-23","team1":"CSK","team2":"RCB","venue":"MA Chidambaram Stadium, Chennai","winner":"CSK","margin":"6 runs","motm":"Ravindra Jadeja","team1_score":"192/4","team2_score":"186/8","summary":"Jadeja's all-round show (72 & 3/19) sealed a thrilling win."},
+    {"match_id":"M03","date":"2026-03-24","team1":"GT","team2":"SRH","venue":"Narendra Modi Stadium, Ahmedabad","winner":"GT","margin":"22 runs","motm":"Shubman Gill","team1_score":"208/3","team2_score":"186/7","summary":"Gill's majestic 112*(58) set up a comfortable GT victory."},
+    {"match_id":"M04","date":"2026-03-25","team1":"RR","team2":"DC","venue":"Sawai Mansingh Stadium, Jaipur","winner":"RR","margin":"5 wickets","motm":"Jos Buttler","team1_score":"175/6","team2_score":"178/5","summary":"Buttler's clinical 82*(51) chased down the target with ease."},
+    {"match_id":"M05","date":"2026-03-27","team1":"MI","team2":"PBKS","venue":"Wankhede Stadium, Mumbai","winner":"MI","margin":"34 runs","motm":"Jasprit Bumrah","team1_score":"201/5","team2_score":"167/9","summary":"Bumrah's lethal 4/18 demolished PBKS middle order."},
+    {"match_id":"M06","date":"2026-03-29","team1":"SRH","team2":"LSG","venue":"Rajiv Gandhi Stadium, Hyderabad","winner":"SRH","margin":"42 runs","motm":"Travis Head","team1_score":"225/4","team2_score":"183/8","summary":"Head's blistering 118*(55) — the highest score of the season."},
+    {"match_id":"M07","date":"2026-04-01","team1":"RCB","team2":"GT","venue":"M Chinnaswamy Stadium, Bengaluru","winner":"RCB","margin":"3 wickets","motm":"Glenn Maxwell","team1_score":"195/6","team2_score":"198/7","summary":"Maxwell's 105*(52) almost single-handedly won it for RCB."},
+    {"match_id":"M08","date":"2026-04-03","team1":"DC","team2":"CSK","venue":"Arun Jaitley Stadium, Delhi","winner":"CSK","margin":"18 runs","motm":"Ruturaj Gaikwad","team1_score":"188/5","team2_score":"170/9","summary":"Gaikwad's composed 92(64) anchored CSK's innings perfectly."},
+    {"match_id":"M09","date":"2026-04-05","team1":"KKR","team2":"RR","venue":"Eden Gardens, Kolkata","winner":"KKR","margin":"4 wickets","motm":"Andre Russell","team1_score":"189/5","team2_score":"190/6","summary":"Russell's explosive 78*(32) turned the game in the last 3 overs."},
+    {"match_id":"M10","date":"2026-04-07","team1":"PBKS","team2":"SRH","venue":"IS Bindra Stadium, Mohali","winner":"SRH","margin":"9 wickets","motm":"Heinrich Klaasen","team1_score":"152/8","team2_score":"155/1","summary":"Klaasen's unbeaten 104*(56) made light work of the chase."},
+    {"match_id":"M11","date":"2026-04-09","team1":"GT","team2":"MI","venue":"Narendra Modi Stadium, Ahmedabad","winner":"GT","margin":"27 runs","motm":"Rashid Khan","team1_score":"195/5","team2_score":"168/8","summary":"Rashid's 4/22 and a quick 42*(18) made him unstoppable."},
+    {"match_id":"M12","date":"2026-04-11","team1":"CSK","team2":"KKR","venue":"MA Chidambaram Stadium, Chennai","winner":"KKR","margin":"2 runs","motm":"Sunil Narine","team1_score":"187/6","team2_score":"185/7","summary":"A nail-biting finish — Narine's 3/18 defended 187 by just 2 runs."},
+    {"match_id":"M13","date":"2026-04-14","team1":"RCB","team2":"DC","venue":"M Chinnaswamy Stadium, Bengaluru","winner":"RCB","margin":"6 wickets","motm":"Virat Kohli","team1_score":"165/4","team2_score":"161/7","summary":"Kohli's masterclass 89*(62) in a low-scoring thriller."},
+    {"match_id":"M14","date":"2026-04-16","team1":"LSG","team2":"PBKS","venue":"Ekana Stadium, Lucknow","winner":"PBKS","margin":"5 runs","motm":"Kagiso Rabada","team1_score":"173/9","team2_score":"178/6","summary":"Rabada's 3/32 in the death overs swung it for PBKS."},
+    {"match_id":"M15","date":"2026-04-18","team1":"RR","team2":"GT","venue":"Sawai Mansingh Stadium, Jaipur","winner":"GT","margin":"15 runs","motm":"Shubman Gill","team1_score":"177/8","team2_score":"192/4","summary":"Gill continues his golden run with 87*(52)."},
+    {"match_id":"M16","date":"2026-04-20","team1":"MI","team2":"CSK","venue":"Wankhede Stadium, Mumbai","winner":"MI","margin":"7 wickets","motm":"Suryakumar Yadav","team1_score":"194/3","team2_score":"190/6","summary":"SKY's 108*(54) lit up Wankhede in the biggest rivalry."},
+    {"match_id":"M17","date":"2026-04-23","team1":"SRH","team2":"RCB","venue":"Rajiv Gandhi Stadium, Hyderabad","winner":"SRH","margin":"31 runs","motm":"Pat Cummins","team1_score":"212/5","team2_score":"181/9","summary":"Captain Cummins led from the front with 3/21 and a handy 35."},
+    {"match_id":"M18","date":"2026-04-25","team1":"DC","team2":"LSG","venue":"Arun Jaitley Stadium, Delhi","winner":"DC","margin":"8 wickets","motm":"David Warner","team1_score":"176/2","team2_score":"172/7","summary":"Warner's vintage 92*(58) guided DC home comfortably."},
+    {"match_id":"M19","date":"2026-04-28","team1":"KKR","team2":"SRH","venue":"Eden Gardens, Kolkata","winner":"KKR","margin":"12 runs","motm":"Shreyas Iyer","team1_score":"198/5","team2_score":"186/7","summary":"Iyer's captaincy masterclass — 94(60) and sharp field placements."},
+    {"match_id":"M20","date":"2026-05-01","team1":"GT","team2":"CSK","venue":"Narendra Modi Stadium, Ahmedabad","winner":"GT","margin":"6 wickets","motm":"Rashid Khan","team1_score":"181/4","team2_score":"178/6","summary":"Rashid's 3/24 restricted CSK, then Gill finished it off."}
+  ],
+  "season_stats": {
+    "orange_cap": {"player":"Shubman Gill","team":"GT","runs":623},
+    "purple_cap": {"player":"Jasprit Bumrah","team":"MI","wickets":24},
+    "most_sixes": {"player":"Travis Head","team":"SRH","sixes":38},
+    "most_fours": {"player":"Virat Kohli","team":"RCB","fours":62},
+    "highest_score": {"player":"Travis Head","team":"SRH","score":"118*","against":"LSG"},
+    "best_bowling": {"player":"Jasprit Bumrah","team":"MI","figures":"4/18","against":"PBKS"},
+    "highest_team_total": {"team":"SRH","score":"225/4","against":"LSG"},
+    "lowest_team_total": {"team":"PBKS","score":"127/10","against":"GT"},
+    "fastest_fifty": {"player":"Andre Russell","team":"KKR","balls":14,"against":"RR"},
+    "most_dot_balls_bowled": {"player":"Jasprit Bumrah","team":"MI","dots":312}
+  }
+}
